@@ -63,3 +63,5 @@ if (crashMode) {
     "\nBatches before the crash were NOT re-processed.",
   );
 }
+
+resonate.stop();
