@@ -6,6 +6,12 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://resonatehq.github.io/examples-ci/">
+    <img src="https://img.shields.io/endpoint?url=https://resonatehq.github.io/examples-ci/status/example-batch-processor-ts.json" alt="examples-ci status">
+  </a>
+</p>
+
 # Batch Processor
 
 Durable bulk import with checkpoint-based progress tracking. Splits a record set into batches and processes them sequentially. If the process crashes mid-import, it resumes from the last completed batch — not from the beginning.
